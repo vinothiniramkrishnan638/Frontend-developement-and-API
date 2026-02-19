@@ -1,0 +1,36 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: white;
+    padding: 20px;
+}
+.box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.card{
+    background: #180101;
+    border: 5px solid white;
+    padding: 15px;
+    width: 180px;
+    text-align: center;
+    color: white;
+    text-decoration-style: solid;
+}
+.card img{
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    border: 1px solid rgb(221, 231, 241);
+    
+}
+.card p{
+    font-size:13px;
+    margin-top:8px;
+}
+.err{
+    color:rgb(0, 0, 0);
+    font-size: 30px;
+    text-transform: uppercase;
+    text-decoration: solid;
+}
