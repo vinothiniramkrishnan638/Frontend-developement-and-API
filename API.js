@@ -1,4 +1,4 @@
-let url = "https://fakestoreapi.comproducts"
+let url = "https://fakestoreapi.com/products"
 
 let box = document.querySelector(".box")
 let err = document.querySelector(".err")
@@ -29,5 +29,6 @@ fetch(url)
         err.append(msg)
 
         console.log(e)
+
 
     })
